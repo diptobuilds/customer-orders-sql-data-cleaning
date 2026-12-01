@@ -71,7 +71,7 @@ The minimum cleaned order amount was `-2454.49`, the maximum was `2491.63`, and 
 - Numeric conversion and aggregation with `COUNT()`, `MIN()`, `MAX()`, and `AVG()`
 - `IS NULL` checks and conditional aggregation for quality audits
 
-## Suggested Repository Structure
+## Repository Structure
 
 Customer-Orders-SQL-Data-Cleaning/
 ├── README.md
@@ -81,7 +81,6 @@ Customer-Orders-SQL-Data-Cleaning/
     ├── data-quality-checks.png
     ├── cleaned-data.png
     └── final-validation.png
-```
 
 ## Project Scope
 
