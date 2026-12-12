@@ -1,0 +1,156 @@
+﻿CustomerID,Name,Email,Phone,Country,SignupDate,Category,OrderAmount
+1111,  Omar Hernandez,omar.hernandez@yahoo.com,(292) 185-1569,United Kingdom,21-Nov-2022,Sport,
+1064,omar al-sayed   ,omar.al-sayed@yahoo.com,(206) 724-0049,united states,08-Aug-2021,Cloths,1144.06
+1122,Barbara Miller,barbara.miller@company.com,727-985-5241,AUS,02-26-21,Clothing,419.82 USD
+1016,Robert Moore,ROBERT.MOORE@COMPANY.COM,139-904-9027,S. Arabia,2022-07-24,SPORTS,"(1,592.44)"
+1116,jennifer aziz,,171-467-7418,CA,14-Jan-2022,BOOKS,(932.96)
+1017,KAREN LOPEZ,karen.lopez@hotmail.com,+10715451680,DE,01-17-24,Apparel,149.70 USD
+1141,DAVID GONZALEZ,david.gonzalez@company.com,1091043006,Britain,"August 10, 2022",SPORTS,"(1,067.58)"
+1127,william wilson,WILLIAM.WILSON@OUTLOOK.COM,(525) 007-4329,Australia,09/30/2023,sports,1541.98
+1073,Ahmed Al-Sayed   , ahmed.al-sayed@hotmail.com ,+19837354033,usa ,08-29-21,electronics,1743.63
+1055,John Khan,JOHN.KHAN@GMAIL.COM,396-907-8447,Canada,11-03-24,Book,1142.06
+1104,Barbara Martinez   , barbara.martinez@outlook.com ,(386) 571-9182,england,"June 03, 2021",Toys,1095.93
+,,,,,,,
+1062,James Jackson,james.jackson@hotmail.com,986-652-4041,germany,25-Jun-2023,Apparel,546.76
+1093,Patricia Jackson,patricia.jackson@hotmail.com,+11751863637,U.K.,24-Oct-2022,Book,N/A
+1036,Barbara Davis,BARBARA.DAVIS@GMAIL.COM,(445) 107-6226,Britain,2024-12-12,Book,194.11
+1087,Charles Aziz, charles.aziz@yahoo.com ,(966) 033-4191,DE,18-Jan-2022,Electronic,N/A
+1022,Barbara Lopez,barbara.lopez@hotmail.com,172.400.5045,U.K.,2023-06-02,sports,"1,334.95 USD"
+1008,OMAR MOORE, omar.moore@company.com ,1904966319,canada,2024-07-08,Clothing,"$1,747.52"
+,,,,,,,
+1025,Sarah Aziz,sarah.aziz@hotmail.com,5884247451,england,2021-06-04,clothing,2152.45
+1018,Omar  Williams,omar.williams@yahoo.com,9324808613,United States,08/04/2023,sports,1253.46
+1098,David Gonzalez,david.gonzalez@company.com,1091043006,Britain,"August 10, 2022",SPORTS,"(1,067.58)"
+1084,Susan Hassan,susan.hassan@hotmail.com,7968868058,australia,07/30/2024,Books,1925.85
+1027,Omar  Moore      ,,(382) 675-8692,england,09/03/2024,SPORTS,1544.9
+1026,Joseph Gonzalez, JOSEPH.GONZALEZ@GMAIL.COM ,+14965137098,saudi arabia,2024-06-03,Sports,"(1,593.98)"
+1100,Noura Williams,NOURA.WILLIAMS@GMAIL.COM,+14252410564,united states,11-May-2021,Toys,"1,247.93 USD"
+1121,Mary Martinez,mary.martinez@yahoo.com,508.214.8628,Saudi Arabia,2021-12-22,electronics,
+1075,linda miller,LINDA.MILLER@HOTMAIL.COM,772.522.8728,United Kingdom,12/10/2023,Books,2363.79
+1023,  David Hassan   ,david.hassan@yahoo.com,074-821-7594,australia,19-May-2023,SPORTS,
+1116,jennifer aziz,,171-467-7418,CA,14-Jan-2022,BOOKS,(932.96)
+1074,Richard Aziz,richard.aziz@hotmail.com,+17535560932,Saudi Arabia,"June 19, 2022",Electronics ,"(1,454.17)"
+1106,  KAREN AL-SAYED,KAREN.AL-SAYED@GMAIL.COM,+15680442067,DE,2024-02-01,Electronics,1163.18
+1040,Richard Martin,richard.martin@hotmail.com,+15182037788,canada,22-Nov-2021,Book,"$2,296.07"
+1137,patricia rodriguez,patricia.rodriguez@company.com,+16149331637,UK,11/24/2022,BOOKS,130.55
+1083,Richard Rodriguez,richard.rodriguez@outlook.com,+15193982807,canada,03-06-22,Home&Garden,N/A
+1107,  FATIMA MOORE,fatima.moore@outlook.com,101-372-1510,S. Arabia,2021-04-14,SPORTS,"$2,056.89"
+1082,mary garcia,mary.garcia@yahoo.com,(065) 965-7569,Canada,08-Sep-2022,Electronics ,
+1112,Ahmed Rodriguez,ahmed.rodriguez@company.com,264.422.0969,Germany,"January 08, 2022",TOYS,2303.78
+1014,Karen Rodriguez,karen.rodriguez@outlook.com,909-133-4123,USA,02/05/2024,sports,(21.65)
+1005,MARY SMITH,MARY.SMITH@YAHOO.COM,(665) 876-0366,united states,11/25/2024,CLOTHING,N/A
+1103,JOHN LOPEZ,JOHN.LOPEZ@COMPANY.COM,3832060385,usa ,11/21/2024,Cloths,18.63
+1001,Ahmed Brown,,356.159.5148,US,09-27-24,Sport,"$1,014.96"
+1044,Patricia Martinez,patricia.martinez@yahoo.com,8141247826,Canada,03-31-22,Cloths,"(2,327.22)"
+1035,Charles Wilson   ,charles.wilson@company.com,(147) 679-7643,DE,22-Aug-2021,Toy,290.56
+1136,SARA MOORE,sara.moore@company.com,883.755.0375,S. Arabia,07-Sep-2024,ELECTRONICS,298.35
+1118,PATRICIA WILLIAMS, patricia.williams@company.com ,(233) 206-1632,australia,13-Jun-2022,Clothing,231.26 USD
+1143,FATIMA MOORE,fatima.moore@outlook.com,101-372-1510,S. Arabia,2021-04-14,SPORTS,"$2,056.89"
+1056,jennifer rodriguez,jennifer.rodriguez@hotmail.com,815-371-4732,Germany,14-Apr-2021,BOOKS,"(2,162.45)"
+1096,THOMAS HERNANDEZ, thomas.hernandez@yahoo.com ,275.326.9731,Saudi Arabia,10/14/2021,CLOTHING,"$1,829.07"
+1013,richard brown, RICHARD.BROWN@OUTLOOK.COM ,520-471-1671,Saudi Arabia,2021-11-07,Home&Garden,
+1094,Karen Johnson,,+10127706324,Germany,07/16/2022,Electronic,$637.22
+1019,Linda Martinez,LINDA.MARTINEZ@COMPANY.COM,+12146584044,united states,04-02-24,clothing,"(1,124.67)"
+1003,Layla Brown,,176-936-7632,australia,11/09/2024,Sports,
+1078,Joseph Moore   , joseph.moore@hotmail.com ,(397) 401-4890,USA,10/07/2022,electronics,1473.78
+1089,Charles Thomas, charles.thomas@yahoo.com ,050-723-6887,germany,11-03-24,BOOKS,"(1,779.70)"
+1109,Patricia Aziz,patricia.aziz@outlook.com,(930) 407-8593,Germany,2021-07-25,clothing,677.32
+1092,robert khan, robert.khan@company.com ,+10422325367,UK,28-Mar-2024,Toy,N/A
+1130,  Khalid Johnson, KHALID.JOHNSON@GMAIL.COM ,(472) 304-6184,canada,2024-05-25,Apparel,N/A
+1117,omar wilson,,158.693.8068,germany,01-02-24,Electronics ,"(2,205.91)"
+1099,Ahmed  Martinez      ,,2856914630,Canada,06-26-21,Home & Garden,1141.63
+1053,Robert Williams,robert.williams@hotmail.com,912-517-7852,australia,"August 03, 2024",toys,N/A
+1139,Susan Lopez,susan.lopez@hotmail.com,+14858333945,australia,2021-09-29,Home&Garden,1780.23
+1059,Richard Khan   ,richard.khan@outlook.com,5269495888,AUS,"December 22, 2024",Home&Garden,N/A
+1146,KAREN RODRIGUEZ,karen.rodriguez@outlook.com,909-133-4123,USA,02/05/2024,sports,(21.65)
+1037,  JESSICA WILLIAMS,jessica.williams@company.com,2975161369,U.S.A.,12/10/2023,ELECTRONICS,2178.25
+1033,David Jones,david.jones@outlook.com,983-273-1585,United Kingdom,"July 25, 2022",sports,2020.95
+1131,  Michael Anderson   ,michael.anderson@yahoo.com,208-737-5300,Saudi Arabia,"August 15, 2021",Home & garden,N/A
+1061,linda davis,linda.davis@gmail.com,652-785-8549,U.S.A.,2022-01-29,Home&Garden,
+1049,Barbara Garcia,barbara.garcia@outlook.com,(616) 928-4511,germany,15-Sep-2024,Book,1123.1
+1125,John Davis,john.davis@gmail.com,+18758428241,england,20-Sep-2021,CLOTHING,
+1123,Fatima Brown,fatima.brown@outlook.com,229-034-9446,S. Arabia,12-16-22,Book,$557.25
+1032,Richard Al-Sayed,richard.al-sayed@yahoo.com,545-271-1116,Canada,2023-02-03,CLOTHING,164.05
+1138,  David Johnson,DAVID.JOHNSON@COMPANY.COM,(697) 829-2216,usa ,"May 14, 2024",Book,"$1,267.71"
+1142,NOURA WILLIAMS,NOURA.WILLIAMS@GMAIL.COM,+14252410564,united states,11-May-2021,Toys,"1,247.93 USD"
+1090,jennifer johnson,,797-881-9148,germany,01/16/2024,ELECTRONICS,1372.69
+1015,Joseph Moore,JOSEPH.MOORE@OUTLOOK.COM,+19361832421,United States,06-Dec-2021,TOYS,"(1,106.30)"
+1129,Yousef Hassan,yousef.hassan@hotmail.com,6033230982,United States,01/21/2023,Toy,"$2,193.21"
+1134,David Williams,DAVID.WILLIAMS@OUTLOOK.COM,+18993588916,KSA,14-Sep-2023,Home & garden,384.41
+1061,linda davis,linda.davis@gmail.com,652-785-8549,U.S.A.,2022-01-29,Home&Garden,
+1135,Ahmed Taylor   , ahmed.taylor@outlook.com ,(408) 386-6317,CA,03-19-24,Sports,"(2,143.62)"
+1080,Noura Davis,noura.davis@company.com,+11426265511,United Kingdom,09-24-22,TOYS,N/A
+1088,Layla Hernandez,layla.hernandez@outlook.com,+14991251341,USA,2023-02-04,Electronics ,980.33 USD
+1038,john al-sayed   ,john.al-sayed@yahoo.com,+13124329212,england,"August 09, 2023",SPORTS,1707.62
+1047,Patricia Al-Sayed   ,,051-531-9520,saudi arabia,24-Jan-2024,sports,2078.5
+1086,Michael  Martinez,michael.martinez@yahoo.com,177-514-0105,United Kingdom,2024-10-18,electronics,"1,297.24 USD"
+1043,Noura Rodriguez   ,noura.rodriguez@company.com,379.473.8347,Australia,"January 24, 2023",Home & garden,"$1,162.27"
+1113,david johnson,david.johnson@yahoo.com,+15704331541,usa ,01/03/2021,SPORTS,"(1,103.98)"
+1028,william johnson,WILLIAM.JOHNSON@HOTMAIL.COM,5064317139,United Kingdom,14-Apr-2021,electronics,2472.22
+1105,sara moore, sara.moore@hotmail.com ,+19121277561,australia,2023-01-04,Home & garden,$781.14
+1013,richard brown, RICHARD.BROWN@OUTLOOK.COM ,520-471-1671,Saudi Arabia,2021-11-07,Home&Garden,
+1012,Noura Hernandez,NOURA.HERNANDEZ@HOTMAIL.COM,(374) 989-4134,USA,2023-01-10,Electronic,50.16 USD
+,,,,,,,
+1069,Linda Thomas,linda.thomas@yahoo.com,6766182512,canada,"March 16, 2023",clothing,
+1070,  PATRICIA BROWN,patricia.brown@company.com,(106) 903-3119,Australia,"July 04, 2023",Toys,N/A
+1054,Sara Williams,sara.williams@yahoo.com,1438424981,DE,2024-08-05,CLOTHING,
+1021,  Joseph Al-Sayed,joseph.al-sayed@hotmail.com,262-174-5961,saudi arabia,"October 13, 2024",Apparel,2386.04
+1145,OMAR  MOORE,,(382) 675-8692,england,09/03/2024,SPORTS,1544.9
+1009,Joseph Jackson,,185.067.1657,KSA,2023-06-11,Electronics ,"$2,414.20"
+1067,Jessica Miller,jessica.miller@company.com,187.851.9108,DE,"February 19, 2022",CLOTHING,$387.38
+1024,Robert Martin,ROBERT.MARTIN@HOTMAIL.COM,(097) 439-5339,AUS,2024-10-20,Clothing,2259.96
+1029,yousef hernandez,yousef.hernandez@yahoo.com,,Canada,"September 24, 2021",Home&Garden,N/A
+1133,Fatima Miller   ,fatima.miller@outlook.com,(202) 169-7972,canada,17-Feb-2023,Home & Garden,2158.5
+1041,David Moore   ,DAVID.MOORE@HOTMAIL.COM,+19251925462,united states,12/22/2024,Sport,1403.92
+1126,Susan Smith   ,susan.smith@hotmail.com,170-999-1738,United Kingdom,10-26-24,Sport,1041.57
+1101,KAREN JACKSON   ,karen.jackson@company.com,,United States,05/16/2022,ELECTRONICS,919.48
+1010,Noura Garcia,noura.garcia@hotmail.com,799-650-7527,Australia,28-Dec-2022,TOYS,709.95 USD
+1058,  OMAR MILLER,omar.miller@gmail.com,(878) 499-1216,AUS,"November 26, 2022",Home&Garden,
+1071,Barbara Wilson,BARBARA.WILSON@HOTMAIL.COM,534.283.6440,canada,2024-04-26,Toy,N/A
+1074,Richard Aziz,richard.aziz@hotmail.com,+17535560932,Saudi Arabia,"June 19, 2022",Electronics ,"(1,454.17)"
+1102,sarah miller   ,SARAH.MILLER@OUTLOOK.COM,195-180-2380,germany,05-22-21,Home&Garden,"$1,937.22"
+1063,charles davis,CHARLES.DAVIS@YAHOO.COM,016.571.2082,U.S.A.,08-30-24,ELECTRONICS,1631.59
+1039,Susan Martin,SUSAN.MARTIN@OUTLOOK.COM,058-147-7005,US,06/07/2021,Toy,"1,164.84 USD"
+1128,Yousef  Davis,yousef.davis@hotmail.com,(033) 542-1689,saudi arabia,12/09/2021,Clothing,$756.03
+1108,PATRICIA JONES   ,patricia.jones@hotmail.com,768.701.4626,KSA,"August 09, 2024",electronics,1582.42
+1079,Ahmed Moore   ,ahmed.moore@outlook.com,+11850163159,united states,05-04-24,Electronic,$88.62
+1081,JESSICA THOMAS,jessica.thomas@gmail.com,466-183-9826,UK,12-Oct-2021,TOYS,N/A
+1100,Noura Williams,NOURA.WILLIAMS@GMAIL.COM,+14252410564,united states,11-May-2021,Toys,"1,247.93 USD"
+1007,  Sarah Miller,SARAH.MILLER@OUTLOOK.COM,+17080531003,Australia,"February 11, 2021",sports,(607.78)
+1077,David Anderson,DAVID.ANDERSON@YAHOO.COM,615-679-3341,United Kingdom,07-11-21,ELECTRONICS,(952.27)
+1131,  Michael Anderson   ,michael.anderson@yahoo.com,208-737-5300,Saudi Arabia,"August 15, 2021",Home & garden,N/A
+1119,Sarah Johnson,,616.229.9911,Saudi Arabia,"August 09, 2022",Book,"$2,196.57"
+1124,Khalid  Wilson,khalid.wilson@hotmail.com,545-444-3283,Germany,05-13-24,Sport,1706.68
+1006,Linda Taylor,linda.taylor@company.com,656-272-9806,DE,03/01/2024,Electronics,N/A
+1027,Omar  Moore      ,,(382) 675-8692,england,09/03/2024,SPORTS,1544.9
+1120,Sarah Jones, sarah.jones@company.com ,307-450-5444,CA,11/26/2024,clothing,348.95
+1091,KHALID GARCIA,KHALID.GARCIA@OUTLOOK.COM,1339596292,USA,02/28/2022,Book,"1,337.72 USD"
+1060,  Joseph Taylor,joseph.taylor@gmail.com,309.728.9623,Canada,03/18/2024,electronics,$62.06
+1085,Fatima Hassan   ,fatima.hassan@outlook.com,(388) 899-3756,CA,"October 23, 2024",CLOTHING,389.6
+,,,,,,,
+1066,  Thomas Davis, thomas.davis@hotmail.com ,017.426.8414,saudi arabia,2024-06-12,sports,"(2,394.04)"
+1042,  Layla Brown,LAYLA.BROWN@COMPANY.COM,(423) 573-3221,AUS,"July 27, 2021",Books,1659.89
+1034,Sarah Moore,,+14024455022,S. Arabia,2021-05-23,Sports,243.02 USD
+1068,  Layla Jackson, layla.jackson@company.com ,874.064.0391,Germany,18-May-2023,Toys,N/A
+1072,Khalid Aziz,KHALID.AZIZ@OUTLOOK.COM,342-708-6688,USA,2023-03-07,Sport,520.29
+1110,  David Martinez,david.martinez@outlook.com,590.599.2937,DE,2022-09-25,Apparel,N/A
+1011,William Rodriguez,william.rodriguez@outlook.com,014-363-4957,Britain,24-Dec-2023,Apparel,"2,491.63 USD"
+1097,Fatima Hassan,fatima.hassan@company.com,+14389836403,S. Arabia,03/02/2023,clothing,"1,256.46 USD"
+1031,WILLIAM MILLER, WILLIAM.MILLER@OUTLOOK.COM ,(499) 856-9847,australia,05-24-24,Toys,N/A
+1132,Sara Davis   , SARA.DAVIS@HOTMAIL.COM ,4556110022,U.K.,01-03-23,Electronics ,681.75
+1045,Joseph  Smith,joseph.smith@hotmail.com,(472) 779-0104,Australia,"November 03, 2021",SPORTS,$291.30
+1048,Thomas Martin   ,THOMAS.MARTIN@OUTLOOK.COM,5486874034,U.K.,08-Apr-2021,Cloths,$324.32
+1020,Khalid Brown,khalid.brown@yahoo.com,,canada,08-27-23,Home & garden,2471.21
+1046,  David Taylor,david.taylor@gmail.com,246.095.3962,United Kingdom,09-Dec-2023,Books,"2,384.21 USD"
+1115,William Jones, WILLIAM.JONES@OUTLOOK.COM ,(884) 443-1069,australia,2023-10-03,Home & Garden,(911.66)
+1076,Joseph Jones,JOSEPH.JONES@GMAIL.COM,977.008.8600,canada,"July 17, 2022",Cloths,57.6
+1050,james martin,james.martin@company.com,(658) 202-9702,Saudi Arabia,29-Apr-2022,TOYS,966.39 USD
+1051,James Brown,JAMES.BROWN@COMPANY.COM,102-786-8144,S. Arabia,"March 16, 2022",Home&Garden,1739.54
+1140,Susan Martin,SUSAN.MARTIN@COMPANY.COM,062.003.4244,Germany,08-May-2021,electronics,N/A
+1095,  Susan Khan, susan.khan@yahoo.com ,(938) 700-5162,germany,2021-05-26,BOOKS,236.99
+,,,,,,,
+1114,susan rodriguez,susan.rodriguez@outlook.com,040-541-1526,USA,"June 03, 2021",Electronics,854.81
+1052,  linda johnson   ,linda.johnson@gmail.com,+18844225831,UK,2021-10-12,BOOKS,80.32 USD
+1065,Robert Johnson   ,robert.johnson@gmail.com,(549) 329-6685,Saudi Arabia,04/01/2023,electronics,"(2,454.49)"
+1004,Sarah Williams,sarah.williams@gmail.com,798.687.2774,Germany,29-Jul-2024,Toy,"$1,572.47"
+CustomerID,Name,Email,Phone,Country,SignupDate,Category,OrderAmount
